@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemini-hero"
+version = "1.0.0"
+description = "Cinema-grade hero image generator using Google Gemini 2.5 Flash Image"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Daniel Wesseling", email = "daniel@netzhandwerker.de"}]
+keywords = ["gemini", "image-generation", "hero-image", "ai", "documentary"]
+dependencies = [
+    "google-genai>=0.4.0",
+    "pillow>=10.0.0",
+    "click>=8.1.0",
+]
+
+[project.scripts]
+gemini-hero = "gemini_hero.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/netzhandwerker/gemini-hero"
+Issues = "https://github.com/netzhandwerker/gemini-hero/issues"

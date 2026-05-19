@@ -1,0 +1,6 @@
+# Example prompts in `name | prompt` format
+electrician-cable-routing | Electrician in safety vest routes power cables through a cable tray in a workshop ceiling, fluorescent lighting, photo
+solar-installer-roof      | Solar installer in safety harness mounts a panel on a residential pitched roof, overcast sky, photo
+network-rack              | IT technician patches fiber cables in a rack-mounted patch panel, server room with neutral lighting, photo
+workshop-soldering        | Hand of a maker soldering a through-hole component on a green PCB, North German workshop, photo
+data-center-corridor      | Empty corridor between two rows of server racks, blue LED indicator lights, no people, photo
